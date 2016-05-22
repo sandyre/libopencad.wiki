@@ -19,3 +19,4 @@ Missing geometries:
 * Mtext
 * Region (?)
 * Body (?)
+* Solid 3D
