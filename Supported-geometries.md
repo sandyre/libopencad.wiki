@@ -20,3 +20,4 @@ Missing geometries:
 * Region (?)
 * Body (?)
 * Solid 3D
+* Ray
