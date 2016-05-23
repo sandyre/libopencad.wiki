@@ -10,6 +10,7 @@ Can be extracted from CAD file:
 * Polyline 2D
 * Polyline 3D
 * LWPolyline
+* Ray
 
 Missing geometries:
 * Hatch
@@ -20,4 +21,3 @@ Missing geometries:
 * Region (?)
 * Body (?)
 * Solid 3D
-* Ray
