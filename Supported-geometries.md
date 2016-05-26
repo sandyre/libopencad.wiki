@@ -20,5 +20,14 @@ Missing geometries:
 * Polyline PFace (?)
 * Region (?)
 * Body (?)
-* Solid 3D
 * Dimensions (7 types) - done internal reading, no API provided for now.
+* 3dface
+* 3DSOLID
+* HELIX
+* MLINE
+* SHAPE
+* SURFACE
+* TRACE
+* WIPEOUT
+* XLINE
+* MLine
