@@ -18,7 +18,7 @@
 * Hatch (under development)
 * Polyline Mesh (under development)
 * Polyline PFace (how to make it in ACAD?)
-* Region (under work)
+* Region (under development)
 * Body (how to make it in ACAD?)
 * Dimensions (7 types) - done internal reading, but no "API" representation.
 * 3dface (under development)
