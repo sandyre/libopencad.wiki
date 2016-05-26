@@ -11,13 +11,14 @@ Can be extracted from CAD file:
 * Polyline 3D
 * LWPolyline
 * Ray
+* Raster (Images)
 
 Missing geometries:
 * Hatch
-* Raster
 * Polyline Mesh
 * Polyline PFace (?)
 * Mtext
 * Region (?)
 * Body (?)
 * Solid 3D
+* Dimensions (7 types) - done internal reading, no API provided for now.
