@@ -12,12 +12,12 @@ Can be extracted from CAD file:
 * LWPolyline
 * Ray
 * Raster (Images)
+* MText
 
 Missing geometries:
 * Hatch
 * Polyline Mesh
 * Polyline PFace (?)
-* Mtext
 * Region (?)
 * Body (?)
 * Solid 3D
