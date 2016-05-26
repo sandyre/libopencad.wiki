@@ -13,6 +13,8 @@
 * Ray
 * Raster (Images)
 * MText
+* MLine
+* XLine
 
 ## Missing geometries:
 * Hatch (under development)
