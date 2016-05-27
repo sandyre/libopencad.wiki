@@ -16,6 +16,7 @@
 * MLine
 * XLine
 * Polyface Mesh ( == DWG Polyline Pface? )
+* 3DFace
 
 ## Missing geometries:
 * Hatch (under development)
