@@ -19,6 +19,7 @@
 * 3DFace
 
 ## Missing geometries:
+* Tolerance (under active development)
 * Hatch (under development)
 * Region (under development)
 * Body (how to make it in ACAD?)
