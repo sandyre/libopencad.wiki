@@ -29,8 +29,5 @@
 * SHAPE (under development)
 * SURFACE (how to make it in ACAD?)
 * TRACE (how to make it in ACAD?)
-* WIPEOUT (dwg spec. doesnot cover it)
-
-
-
+* WIPEOUT (no API representation, handled as common entity)
 * Polyline Mesh == Polyline PFace (in ACAD)?
